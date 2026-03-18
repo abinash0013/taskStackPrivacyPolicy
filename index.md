@@ -84,4 +84,4 @@ Changes will be notified via the app or updated on this page.
 
 If you have any questions or concerns, contact us at:
 
-Email: sjourn4@gmail.com
+Email: supporttaskstack@gmail.com
